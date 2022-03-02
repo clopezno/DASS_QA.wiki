@@ -19,6 +19,6 @@
 * [Objetivos y requisitos](https://github.com/clopezno/DASS_QA/wiki/PG04_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/clopezno/DASS_QA/wiki/PG04_Enunciado)
 * Resultados obtenidos por los estudiantes
-    * [Descripción de componentes]()
+    * [Descripción de componentes](https://github.com/clopezno/DASS_QA/wiki/PG04_Componentes)
     * [Entidades con defectos](https://github.com/clopezno/DASS_QA/wiki/PG04_Entidades-con-defecto)
 
