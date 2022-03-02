@@ -1,4 +1,4 @@
-|                     | Codacy | Codebeat | Code Climate | SonarQube |
+|                     | [Codacy](http:\\enlace vídeo estudiante) | [Codebeat](http:\\enlace vídeo estudiante) | [Code Climate]((http:\\enlace vídeo estudiante) | [SonarQube]((http:\\enlace vídeo estudinte) |
 |---------------------|--------|----------|--------------|-----------|
 | Medida 1	      |        |	  |		 |	     | 
 | Medida 2	      |        |	  |		 |	     | 
