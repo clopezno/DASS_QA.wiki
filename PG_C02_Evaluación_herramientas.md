@@ -1,9 +1,10 @@
-|                     | [Codacy](http:\\enlace vídeo estudiante) | [Codebeat](http:\\enlace vídeo estudiante) | [Code Climate]((http:\\enlace vídeo estudiante) | [SonarQube]((http:\\enlace vídeo estudinte) |
+|                     | [Codacy](http:\\enlace vídeo estudiante) | [Codebeat](http:\\enlace vídeo estudiante) | [Code Climate]((http:\\enlace vídeo estudiante) | [SonarQube]((https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/mcs1005_alu_ubu_es/EVmS7s92TKFDoEX6Nb8uGEIBMMp4eUZTKEzqPInlCDJ33g?e=TIL8fX) |
 |---------------------|--------|----------|--------------|-----------|
-| Medida 1	      |        |	  |		 |	     | 
-| Medida 2	      |        |	  |		 |	     | 
-| Medida 3	      |        |	  |		 |	     | 
-| Medida 4	      |        |	  |		 |	     | 
-| Medida 5	      |        |	  |		 |	     | 
-| Medida 6	      |        |	  |		 |	     | 
-| Medida añadir  si hacen falta      |        |	  |		 |	     | 
+| Nº Lenguajes soportados	      |        |	  |		 |	27    | 
+| Integración repositorios	      |        |	  |		 |	4     | 
+| Servicio	      |        |	  |		 |	Local y _on cloud_     |    
+| Nº métricas de código	      |        |	  |		 |	8     | 
+| Nº características	      |        |	  |		 |	9     | 
+| Badges	      |        |	  |		 |	Sí (11)     | 
+| Reportes      |        |	  |		 |	Sí (.pdf, de pago)     | 
+| Autenticación |        |	  |		 |	Sí     | 
