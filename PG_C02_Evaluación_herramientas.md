@@ -5,6 +5,7 @@
 | Servicio	      |        |	  |		 |	Local y _on cloud_     |    
 | Nº métricas de código	      |        |	  |		 |	8     | 
 | Nº características	      |        |	  |		 |	9     | 
+| Configuración de reglas de análisis |        |	  |		 |	Sí     | 
 | Badges	      |        |	  |		 |	Sí (11)     | 
 | Reportes      |        |	  |		 |	Sí (.pdf, de pago)     | 
 | Autenticación |        |	  |		 |	Sí     | 
