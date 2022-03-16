@@ -28,14 +28,19 @@ Finalmente, hay que señalar que es una aplicación gratuita, aunque de esta for
 ## Conclusiones Codacy:
 Codacy es una herramienta que de forma automatizada nos permite optimizar nuestro código, limpiarlo, corregir errores y hacerlo mas sencillo y legible, de tal modo que mejora la calidad del mismo.
 
-Soporta un alto número de lenguajes, en concreto es capaz de evaluar 44 lenguajes de programación.
+Soporta un alto número de lenguajes, en concreto es capaz de evaluar 44 lenguajes de programación, de las herramientas evaluadas es la que mayor número de lenguajes soporta.
 
-Es capaz de integrarse con 3 repositorios (GitHub Cloud, GitHub Enterprise, GitLab Cloud, GitLab Enterprise, Bitbucket Cloud y Bitbuket Server), por lo que su cobertura es muy amplia.
+Es capaz de integrarse con 3 repositorios (GitHub Cloud, GitHub Enterprise, GitLab Cloud, GitLab Enterprise, Bitbucket Cloud y Bitbuket Server), por lo que su cobertura es muy amplia. Si comparamos con el resto de las herramientas vemos que integra alguna menos.
 
+Vemos que tiene el mismo número de métricas que Codebeat y un número bastante inferior que SonarQube que tiene 8.
 Hemos tenido problemas con la cobertura, ya que no la exporta de nuestro proyecto, tenemos que configurar varias cosas que no hemos conseguido que nos muestre aún así, por lo que no resulta muy útil el tener que andar configurando para que nos muestre dicha cobertura.
+
+El número de características en bastante inferior a Codebeat y a SonarQube.
+
+Dispone de configuración de reglas para el análisis al igual que las otras dos herramientas.
 
 Nos ofrece una prueba de 14 días con acceso completo a los repositorios públicos y privados, mayor prioridad y análisis más rápido, un soporte prioritario y tableros avanzados, pero pasada esta prueba tenemos un plan gratuito de código abierto que sólo nos da acceso a repositorios públicos.
 
-A diferencia de otras herramientas con esta no podemos exportar los resultados.
+A diferencia de las otras herramientas con esta no podemos exportar los resultados.
 
 Finalmente podemos decir que es una herramienta muy sencilla de utilizar, con varias funciones y alta configuración.
