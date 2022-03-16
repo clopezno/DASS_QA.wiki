@@ -7,3 +7,16 @@ Podemos destacar además, que al ofrecer el servicio tanto en aplicación de esc
 
 Por último, indicar que sus interfaces de interacción son muy visuales y sencillas de utilizar, incluyéndose gráficos y un visor de código, ofreciendo hasta 11 badges diferentes para visualizar de forma rápida en el repositorio los resultados del análisis. 
 Incluso nos muestra posibles soluciones a los problemas detectados basándose en las reglas establecidas. Todo esto facilita mucho la tarea de los desarrolladores a la hora de resolver los problemas de calidad detectados lo que aporta mucho valor al ciclo de desarrollo de los proyectos, pudiendo ahorrar mucho tiempo tanto localizando como resolviendo dichos problemas.
+
+## Conclusiones Codebeat:
+Codebeat es una aplicación sencilla que calcula un conjunto universal de métricas para los 10 lenguajes soportados para conseguir una buena calidad de código, modificación y mantenibilidad.
+
+Pese a trabajar con menos lenguajes que otras herramientas disponibles, es flexible en su uso con varios repositorios.
+Esta herramienta es open source, por lo que es accesible al público y todos pueden ver, modificar y distribuir el código, y así trabajar de manera colaborativa si fuera necesario.
+
+Por sí sola no dispone de gestión de reportes, pero se pueden utilizar los reporters: ruby-test-reporter y javascript-test-reporter, los cuales son de código abierto y la documentación de Codebeat dispone de un tutorial para su uso.
+
+Al igual que con “Java CI” y “codecov” usados anteriormente, esta herramienta dispone de 1 badge que puede ser utilizado en nuestro repositorio para tener más a mano la calificación “GPA” de calidad que realiza Codebeat.
+
+Finalmente, hay que señalar que es una aplicación gratuita, aunque de esta forma solo sirve para repositorios públicos. La opción de pago es de 20$ al mes permite un número ilimitado de repositorios privados y un servicio dedicado.
+
