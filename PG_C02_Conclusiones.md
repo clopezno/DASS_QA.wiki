@@ -16,7 +16,7 @@ Esta herramienta es open source, por lo que es accesible al público y todos pue
 
 Únicamente se puede usar On cloud, aunque permite analizar las métricas tanto en web como en dispositivos móviles.
 
-Un punto negativo es que solamente
+Un punto negativo es que solamente analiza 4 métricas de código, lo cual está bien para un uso más ágil, pero perdemos cierta información que con otro tipo de herramienta si que obtendríamos.
 
 Por sí sola no dispone de gestión de reportes, pero se pueden utilizar los reporters: ruby-test-reporter y javascript-test-reporter, los cuales son de código abierto y la documentación de Codebeat dispone de un tutorial para su uso.
 
