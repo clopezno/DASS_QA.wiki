@@ -2,7 +2,7 @@
 |---------------------|--------|----------|--------------|-----------|
 | Nº Lenguajes soportados	      |   44   |10	  |		 |	27    | 
 | Integración repositorios	      |   6    |7	  |		 |	4     | 
-| Servicio	      |        |On cloud	  |		 |	Local y _on cloud_     |    
+| Servicio	      | On cloud     |On cloud	  |		 |	Local y _on cloud_     |    
 | Nº métricas de código	      |        |4	  |		 |	8     | 
 | Nº características	      |        |8	  |		 |	9     | 
 | Configuración de reglas de análisis |    Sí    |Sí	  |		 |	Sí     | 
