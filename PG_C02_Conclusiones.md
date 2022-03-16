@@ -41,6 +41,6 @@ Dispone de configuración de reglas para el análisis al igual que las otras dos
 
 Nos ofrece una prueba de 14 días con acceso completo a los repositorios públicos y privados, mayor prioridad y análisis más rápido, un soporte prioritario y tableros avanzados, pero pasada esta prueba tenemos un plan gratuito de código abierto que sólo nos da acceso a repositorios públicos.
 
-A diferencia de las otras herramientas con esta no podemos exportar los resultados.
+A diferencia de las otras herramientas con Codacy no podemos exportar los resultados.
 
 Finalmente podemos decir que es una herramienta muy sencilla de utilizar, con varias funciones y alta configuración.
