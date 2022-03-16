@@ -14,6 +14,10 @@ Codebeat es una aplicación sencilla que calcula un conjunto universal de métri
 Pese a trabajar con menos lenguajes que otras herramientas disponibles, es flexible en su uso con varios repositorios.
 Esta herramienta es open source, por lo que es accesible al público y todos pueden ver, modificar y distribuir el código, y así trabajar de manera colaborativa si fuera necesario.
 
+Únicamente se puede usar On cloud, aunque permite analizar las métricas tanto en web como en dispositivos móviles.
+
+Un punto negativo es que solamente
+
 Por sí sola no dispone de gestión de reportes, pero se pueden utilizar los reporters: ruby-test-reporter y javascript-test-reporter, los cuales son de código abierto y la documentación de Codebeat dispone de un tutorial para su uso.
 
 Al igual que con “Java CI” y “codecov” usados anteriormente, esta herramienta dispone de 1 badge que puede ser utilizado en nuestro repositorio para tener más a mano la calificación “GPA” de calidad que realiza Codebeat.
