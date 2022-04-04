@@ -13,3 +13,9 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Alfredo Asensio  | Ajedrez                                              | 25.018       |
 |                  | Utilidades de seguridad, encriptación, firma digital |              |
 |                  |                                                      |              |
+
+
+| Nombre apellidos | Descripción del componente                           | TLLOC totales |
+|------------------|------------------------------------------------------|--------------|
+| Joaquín García   | HoDoKu                                               |   1.934       |
+| Joaquín García   | Freenono                                             |   102.023     |
