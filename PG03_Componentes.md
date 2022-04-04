@@ -16,6 +16,8 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 
 | Nombre apellidos | Descripción del componente                           | TLLOC totales |
-|------------------|------------------------------------------------------|--------------|
+|------------------|------------------------------------------------------|---------------|
 | Joaquín García   | HoDoKu                                               |   1.934       |
 | Joaquín García   | Freenono                                             |   102.023     |
+| Miguel Collado   | Backgammon	                                          |   18787       |
+| Miguel Collado   | Chess                                                |   46915       |
