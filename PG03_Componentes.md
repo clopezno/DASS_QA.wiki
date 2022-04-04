@@ -21,3 +21,12 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Joaquín García   | Freenono                                             |   102.023     |
 | Miguel Collado   | Backgammon	                                          |   18787       |
 | Miguel Collado   | Chess                                                |   46915       |
+
+
+| Nombre apellidos | Descripción del componente                           | TLLOC totales |
+|------------------|------------------------------------------------------|---------------|
+| Alejandro Fraga  | TicTacToe(3 en raya)                                 |   976         |
+| Alejandro Fraga  | Ajedrez                                              |   1.042       |
+| Alejandro Fraga  | LasDamas                                             |   755         |
+| Alejandro Fraga  | Parchís                                              |   563         |
+| Alejandro Fraga  | Risk                                                 |   2.146       |
