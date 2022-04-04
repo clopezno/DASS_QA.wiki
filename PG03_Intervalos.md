@@ -41,6 +41,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Carolina Colina  |0,14-4,93|1,29-10,08|1,36-26,11|7,10-50,65|
 | Daniel Setó      |0,67-3,03|3,13-60,10|5,41-28,20|15,19-59,62|
 | Alfredo Asensio  |1,00-10,06|3,80-18,20|4,20-70,60|15,6-155,4|
+| Miguel Collado | 0,55-4,94 | 1,42-11,81 | 2,61-31,15|9,28-69,01|
 
 
 ### Métricas de métodos
