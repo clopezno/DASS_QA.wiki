@@ -55,4 +55,5 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Carolina Colina  |1,00-2,30|2,42-9,08|
 | Daniel Setó      |1,00-1,50|3,30-10,14|
 | Alfredo Asensio  |1,00-1,10|3,00-3,40 |
+| Joaquín García  |1,00-2,09|3,00-10,10 |
 
