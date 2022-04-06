@@ -44,7 +44,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Alfredo Asensio  |1,00-10,06|3,80-18,20|4,20-70,60|15,6-155,4|
 | Miguel Collado | 0,55-4,94 | 1,42-11,81 | 2,61-31,15|9,28-69,01|
 | Alejandro Fraga | 2,00-6,90 | 3,60-8,60 |14,30-50,80|23,50-96,70|
-| Andoni Vianez Ullua | 0,00-13,50 | 1,00-14,5 | 1,00-56,00|5,00-106,00|
+| Andoni Vianez Ullua | 0,00-13,50 | 1,00-14,50 | 1,00-56,00|5,00-106,00|
 
 ### Métricas de métodos
 
@@ -59,5 +59,5 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Alfredo Asensio  |1,00-1,10|3,00-3,40 |
 | Joaquín García  |1,00-2,09|3,00-10,10 |
 | Alejandro Fraga  |1,00-3,40|2,80-10,15 |
-| Yobana Nido Alvarez  |1,00-7|3-26 |
+| Yobana Nido Alvarez  |1,00-7,00|3,00-26,00 |
 
