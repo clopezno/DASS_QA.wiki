@@ -13,6 +13,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Ollés       |0,00-4,88|0,00-6,40|0,00-11,70|617,53-709,75|
 |Miguel Collado |5,25-57,81|3,52-16,07|14,99-104,93|555,17-2787,11|
 | Alejandro Fraga    |18,80-56,65|2,75-8,25|15,07-47,87|750,15-1096,40|
+| Andoni Vianez Ulloa    |0,00-123,00|0,00-19,50|0,00-68,00|500,00-5966,00|
 
 ### Métricas de clases
 **Chidamber y Kemerer**
@@ -28,7 +29,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Alfredo Asensio  |3,90-40,2  |3,90-31,4  |0,30-6,6  |0,3-2 |0,00-0,00  |0,00-0,00 |15,6-155,4|
 | Joaquín García   |1,73-15,64 | 2,37-12,68 | 1,00-4,78 | 0,92-1,24 | 0,00-0,31 | 0,00-0,00  |  9,28-69,01 |
 | Alejandro Fraga  |7,80-24,80|4,40-12,60|1,60-4,00|1,00-1,20|0,00-0,40|0,00-0,00|23,50-96,70|
-|                  |     |     |     |      |     |     |              |
+| Yobana Nido      | 1,00-17,50 | 1,00-17,00 | 0,00-7,00  | 1,00-1,00     | 0,00-1,00    |0,00-0,00   | 5,00-106,00             |         
 
 **Lorenz y Kidd** Tamaño por clases
 
@@ -43,7 +44,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Alfredo Asensio  |1,00-10,06|3,80-18,20|4,20-70,60|15,6-155,4|
 | Miguel Collado | 0,55-4,94 | 1,42-11,81 | 2,61-31,15|9,28-69,01|
 | Alejandro Fraga | 2,00-6,90 | 3,60-8,60 |14,30-50,80|23,50-96,70|
-
+| Andoni Vianez Ullua | 0,00-13,50 | 1,00-14,5 | 1,00-56,00|5,00-106,00|
 
 ### Métricas de métodos
 
@@ -58,4 +59,5 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Alfredo Asensio  |1,00-1,10|3,00-3,40 |
 | Joaquín García  |1,00-2,09|3,00-10,10 |
 | Alejandro Fraga  |1,00-3,40|2,80-10,15 |
+| Yobana Nido Alvarez  |1,00-7|3-26 |
 
