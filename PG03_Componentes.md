@@ -30,3 +30,11 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Alejandro Fraga  | LasDamas                                             |   755         |
 | Alejandro Fraga  | Parchís                                              |   563         |
 | Alejandro Fraga  | Risk                                                 |   2.146       |
+
+
+|  Nombre apellidos    | Descripción del componente                           | TLLOC totales |
+|----------------------|------------------------------------------------------|---------------|
+| Yobana Nido Alvarez  | SuperMario                                           |   7.000       |
+| Yobana Nido Alvarez  | Ajedrez                                              |   3.284       |
+| Andoni Vianez Ulloa  | Blockinger                                           |   3.803       |
+| Andoni Vianez Ulloa  | Invaders                                             |   1.670       |
