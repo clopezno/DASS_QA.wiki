@@ -74,8 +74,8 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Tradition Breaker | Clase | PointsTable | Rango de líneas de código: 37 – 320. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/multi/PointsTable.java)  | N/A | inCode |
-|            |           |             |          |                         |                         |
-|            |           |             |          |                         |                         |
+| Andoni Vianez y Yobana Nido           |           |             |          |                         |                         |
+|       Tradition Breaker     |  Clase         |   RankingTable          |    [Clase](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/multi/RankingTable.java)     |       -                  |        inCode                 |
 |            |           |             |          |                         |                         |
 
 **Defectos entre clases – Responsabilidad**
@@ -85,6 +85,11 @@ C6: Otras consultas aplicadas para la detección.
 | God Class  | Clase     |  Controller | Rango de líneas de código: 34 – 442. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/Controller.java)   | WMC=64, ATFD=62, TCC=4.351%  |  Plugin PMD de Eclipse e inCode  |
 | Message Chains | Método | createData(List<E> typeLogs, DataSet<E> dataSet)     | Rango de líneas de código: 101 – 140. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/logs/TableLog.java) | CBO, RPC |  inCode  |
 | Feature Envy | Método | exportCSV(String path)    |  Rango de líneas de código: 75 – 123. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/sigma/SigmaTableNotEnrolled.java) | CBO, RPC |  inCode  |
+| Andoni Vianez y Yobana Nido             |
+|     Feature Envy    |     Método   |     exportCSV      |   [Clase SigmaTableNotEnrolled](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/logs/TableLog.java)    |           CBO, LCOM              |         inCode              |
+|     Feature Envy    |     Método   |     createData      |    [Clase SigmaTableNotEnrolled](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/logs/TableLog.java)    |           CBO, LCOM              |         inCode        |
+|     Message Chains    |     Método   |     exportCSV      |    [Clase TableLog](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/logs/TableLog.java)    |           CBO, RPC              |         inCode          |
+|     Message Chains    |     Método   |     createData      |    [Clase TableLog](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/logs/TableLog.java)    |           CBO, RPC              |         inCode            |
 
 **Defectos entre clases- Adecuación al cambio**
 
