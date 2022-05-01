@@ -45,7 +45,8 @@ C6: Otras consultas aplicadas para la detección.
 | Andoni Vianez y Yobana Nido                                                                         |
 | External Duplication | Método | SelectionController   | [Líneas ]((https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java))| - | incode |
 | External Duplication | Método | SelectionCourseModuleControl   |[Líneas](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionCourseModuleController.java) | - | incode |
-
+| Sibling Duplication | Método | SigmaCourseAddressMap   | [Líneas](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/sigma/SigmaCourseAddressMap.java) | - | incode |
+| Sibling Duplication | Método | SigmaUsualAddressMap    | [Líneas](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/sigma/SigmaUsualAddressMap.java) | - | incode |
 **Defectos dentro de clases -  Lógica condicional**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
