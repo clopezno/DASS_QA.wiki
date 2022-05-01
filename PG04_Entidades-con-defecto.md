@@ -47,6 +47,9 @@ C6: Otras consultas aplicadas para la detección.
 | External Duplication | Método | SelectionCourseModuleControl   |[Líneas](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionCourseModuleController.java) | - | incode |
 | Sibling Duplication | Método | SigmaCourseAddressMap   | [Líneas](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/sigma/SigmaCourseAddressMap.java) | - | incode |
 | Sibling Duplication | Método | SigmaUsualAddressMap    | [Líneas](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/sigma/SigmaUsualAddressMap.java) | - | incode |
+
+
+
 **Defectos dentro de clases -  Lógica condicional**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
@@ -60,7 +63,11 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Data Class | Clase     |     WebViewTabsController   |  Rango de líneas de código: 19 – 214. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/WebViewTabsController.java)  |   WMC    |   inCode   |
 | Data Clum  | Método    |   getUserCounts(…)     | Rango de líneas de código: 49 – 52. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/model/datasets/DatasSetCourseModule.java)    |        NP       |    inCode    |
-
+| Andoni Vianez y Yobana Nido  |     |        |     |               |       |
+| Data Class  | Clase    | WebViewTabsController       |  [Clase](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/WebViewTabsController.java)    |  WOC, NOPA, NOAM, WMC             | incode y PMD      |
+| Data Class  | Clase    | DiscussionPost       | [Clase](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/model/DiscussionPost.java)    |  WOC, NOPA, NOAM, WMC             | incode y PMD      |
+| Data Clumps  | Clase    | DatasSet      | [Rango](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/model/datasets/DataSet.java)   |  -             | incode    |
+| Data Clumps  | Clase    | DatasSetCourseModule       |   [Rango](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/model/datasets/DatasSetCourseModule.java) |  -             | incode      |
 
 **Defectos entre clases – Herencia**
 
