@@ -37,9 +37,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-| External Duplication | Método |  initListViewCourseModules(MainController mainController, Course actualCourse) | Rango de líneas de código: 71 – 168 [Enlace] (https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java) | N/A | inCode |
-| External Duplication | Método |  initListViewCourseModules(Course actualCourse)| Rango de líneas de código: 71 – 168. [Enlace] (https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java) | N/A | inCode |
-| Sibling Duplication | Método | createData(List<E> typeLogs, DataSet<E> dataSet) | Rango de líneas de código: 63 – 108. [Enlace] (https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/multi/RankingTable.java) | N/A |  inCode |
+| External Duplication | Método |  initListViewCourseModules(MainController mainController, Course actualCourse) | Rango de líneas de código: 71 – 168. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java) | N/A | inCode |
+| External Duplication | Método |  initListViewCourseModules(Course actualCourse)| Rango de líneas de código: 71 – 168. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java) | N/A | inCode |
+| Sibling Duplication | Método | createData(List<E> typeLogs, DataSet<E> dataSet) | Rango de líneas de código: 63 – 108. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/multi/RankingTable.java) | N/A |  inCode |
 |            |           |             |          |                         |                         |
 
 
@@ -62,7 +62,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-| Tradition Breaker | Clase | PointsTable | Rango de líneas de código: 37 – 320. [Enlace] (https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/multi/PointsTable.java)  | N/A | inCode |
+| Tradition Breaker | Clase | PointsTable | Rango de líneas de código: 37 – 320. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/multi/PointsTable.java)  | N/A | inCode |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
