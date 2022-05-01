@@ -69,8 +69,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
-|            |           |             |          |                         |                         |
+| God Class  | Clase     |  Controller | Rango de líneas de código: 34 – 442. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/Controller.java)   | WMC=64, ATFD=62, TCC=4.351%  |  Plugin PMD de Eclipse e inCode  |
+| Message Chains | Método | createData(List<E> typeLogs, DataSet<E> dataSet)     | Rango de líneas de código: 101 – 140. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/view/chart/logs/TableLog.java) | CBO, RPC |  inCode  |
 
 **Defectos entre clases- Adecuación al cambio**
 
