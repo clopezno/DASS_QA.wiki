@@ -52,7 +52,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
+| Data Class | Clase     |     WebViewTabsController   |  Rango de líneas de código: 19 – 214. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/WebViewTabsController.java)  |   WMC    |   inCode   |
+| Data Clum  | Método    |   getUserCounts(…)     | Rango de líneas de código: 49 – 52. [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/model/datasets/DatasSetCourseModule.java)    |        NP       |    inCode    |
 
 
 **Defectos entre clases – Herencia**
