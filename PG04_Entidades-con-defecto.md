@@ -31,8 +31,8 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3             |    C4    |          C5             |         C6              |
 |------------|-----------|--------------------|----------|-------------------------|-------------------------|
 | Andoni Vianez y Yobana Nido                                                                                |
-| God class  | Clase     |Controller          | [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/Controller.java)   |   WMC=; ATFD; TCC; %                      |  inCode y PMD           |
-| God class  | Clase     |SelectionController | [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java)   | WMC=; ATFD; TCC; %                        |  inCode y PMD           |
+| God class  | Clase     |Controller          | [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/Controller.java)   |   WMC ATFD TCC                     |  inCode y PMD           |
+| God class  | Clase     |SelectionController | [Enlace](https://github.com/yjx0003/UBUMonitor/blob/master/src/main/java/es/ubu/lsi/ubumonitor/controllers/SelectionController.java)   | WMC ATFD TCC                        |  inCode y PMD           |
 
 **Defectos dentro de clases -  Duplicación**
 
